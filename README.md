@@ -1,46 +1,56 @@
-\# Procesador de Lenguajes — MyJS (Grupo 63)
+\# Procesador de Lenguajes — MyJS
 
 
 
-Implementación en Java de un procesador para un subconjunto del lenguaje JavaScript, denominado \*\*MyJS\*\*, desarrollada para la asignatura de Procesadores de Lenguajes.
+\*\*Grupo 63 · Universidad Politécnica de Madrid\*\*
 
 
 
-El proyecto implementa las principales fases de un compilador: análisis léxico, análisis sintáctico ascendente, análisis semántico, gestión de tablas de símbolos y detección de errores.
+Implementación en Java de un procesador para un subconjunto del lenguaje JavaScript, desarrollado para la asignatura de \*\*Procesadores de Lenguajes\*\*.
 
 
 
-\## Características
+\## Descripción
 
 
 
-\- \*\*Análisis léxico:\*\* reconocimiento de tokens y palabras reservadas.
-
-\- \*\*Análisis sintáctico:\*\* análisis ascendente mediante un parser LR.
-
-\- \*\*Análisis semántico:\*\* comprobaciones semánticas del lenguaje.
-
-\- \*\*Tabla de símbolos:\*\* gestión de identificadores y ámbitos.
-
-\- \*\*Gestión de errores:\*\* recopilación de errores durante el procesamiento.
-
-\- \*\*Gramática:\*\* definición de las reglas sintácticas de MyJS.
+El proyecto implementa las principales fases del procesamiento de un lenguaje:
 
 
 
-\## Opciones asignadas al grupo 63
+\- Análisis léxico.
+
+\- Análisis sintáctico ascendente mediante LR.
+
+\- Análisis semántico.
+
+\- Gestión de la tabla de símbolos.
+
+\- Detección y registro de errores.
 
 
 
-\- \*\*Sentencia repetitiva:\*\* `do-while`
+\## Características del lenguaje
 
-\- \*\*Técnica de análisis sintáctico:\*\* ascendente LR
 
-\- \*\*Operador especial:\*\* `|=`
 
-\- \*\*Comentarios:\*\* comentarios de línea `//`
+Las opciones asignadas al Grupo 63 son:
 
-\- \*\*Cadenas:\*\* delimitadas por comillas simples (`'...'`)
+
+
+| Elemento | Implementación |
+
+|---|---|
+
+| Sentencia repetitiva | `do-while` |
+
+| Análisis sintáctico | Ascendente LR |
+
+| Operador especial | `\\|=` |
+
+| Comentarios de línea | `//` |
+
+| Cadenas de texto | Comillas simples (`'...'`) |
 
 
 
@@ -60,15 +70,15 @@ src/
 
 &#x20;   │       ├── Main.java
 
-&#x20;   │       ├── errores/
-
 &#x20;   │       ├── lexer/
 
 &#x20;   │       ├── parser/
 
 &#x20;   │       ├── semantico/
 
-&#x20;   │       └── ts/
+&#x20;   │       ├── ts/
+
+&#x20;   │       └── errores/
 
 &#x20;   └── resources/
 
@@ -78,17 +88,37 @@ src/
 
 
 
-\- `lexer/`: componentes del análisis léxico.
+\- \*\*`lexer/`\*\*: análisis léxico y representación de tokens.
 
-\- `parser/`: gramática y análisis sintáctico LR.
+\- \*\*`parser/`\*\*: gramática, generación de tablas LR y análisis sintáctico.
 
-\- `semantico/`: análisis semántico y tipos de datos.
+\- \*\*`semantico/`\*\*: análisis semántico y tipos de datos.
 
-\- `ts/`: tabla de símbolos.
+\- \*\*`ts/`\*\*: tabla de símbolos.
 
-\- `errores/`: componentes relacionados con la gestión de errores.
+\- \*\*`errores/`\*\*: componentes de gestión de errores.
 
-\- `resources/`: archivos de recursos, incluida la gramática.
+\- \*\*`resources/`\*\*: gramática del lenguaje.
+
+
+
+\## Pruebas
+
+
+
+El repositorio contiene archivos de entrada para probar el procesador, entre ellos `PE1.txt`, `PE1\_OK.txt` y varios archivos `Prueba\*.txt`.
+
+
+
+Los resultados generados durante la ejecución no se incluyen en el control de versiones cuando están dentro de las carpetas excluidas por `.gitignore`.
+
+
+
+\## Memoria del proyecto
+
+
+
+La memoria final del Grupo 63 está disponible en el archivo \[`MEMORIAFINALGrupo63.pdf`](MEMORIAFINALGrupo63.pdf).
 
 
 
@@ -98,15 +128,7 @@ src/
 
 \- Java
 
-\- Flex y Bison como herramientas de apoyo al diseño y comprobación de la gramática, según la memoria del proyecto.
-
-
-
-\## Ejemplos y pruebas
-
-
-
-El repositorio incluye archivos de prueba para comprobar el comportamiento del procesador. Consulta los ejemplos incluidos para ver los programas de entrada y los resultados generados.
+\- Git y GitHub
 
 
 
@@ -114,7 +136,7 @@ El repositorio incluye archivos de prueba para comprobar el comportamiento del p
 
 
 
-El proyecto no incluye actualmente un archivo de configuración de Maven o Gradle. Las instrucciones exactas de compilación y ejecución se documentarán una vez comprobadas las dependencias y el funcionamiento de `Main.java`.
+El proyecto no incluye actualmente una configuración de Maven o Gradle. Las instrucciones de compilación y ejecución deben adaptarse a la configuración del entorno Java utilizado.
 
 
 
@@ -122,7 +144,9 @@ El proyecto no incluye actualmente un archivo de configuración de Maven o Gradl
 
 
 
-Proyecto realizado para la asignatura de \*\*Procesadores de Lenguajes\*\*. Grupo 63.
+\*\*Asignatura:\*\* Procesadores de Lenguajes  
 
+\*\*Grupo:\*\* 63  
 
+\*\*Proyecto:\*\* Procesador de lenguaje MyJS
 

@@ -1,0 +1,4 @@
+let boolean b;
+b = !b;
+b |= b;
+write(b);

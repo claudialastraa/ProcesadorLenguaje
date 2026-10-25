@@ -1,0 +1,10 @@
+function void f(void) {
+  let int a;
+  let int b;
+  let boolean c;
+  a = 10;
+  b = 3;
+  c = a != b;
+  if (c) write(a);
+  return;
+}

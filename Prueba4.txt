@@ -1,0 +1,2 @@
+let boolean b;
+do { write(b); } while (b);

@@ -1,0 +1,42 @@
+let string texto;
+function void pideTexto  
+                  (void)
+{
+	write 'Introduce un texto';
+	read texto;
+}
+function void output  (string _msg1_)
+{
+	write 'Texto introducido:';
+	write _msg1_;
+}
+let int aa_aa ;
+let  int iiii;
+let string s64 ;
+let boolean bo;
+let float rr_rr;
+
+function int ffff  (void)
+{
+  aa_aa=11; 
+
+aa_aa= iiii  +  33;
+
+return aa_aa;
+}	
+
+write  aa_aa ;
+
+
+
+	
+write ffff(rr_rr);
+let float num_real;
+pideTexto();
+let  string  textoAux;textoAux = texto;
+output
+ (
+ textoAux                                                    
+ )
+ ;
+write num_real;

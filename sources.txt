@@ -1,0 +1,17 @@
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\Main.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\lexer\Lexer.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\lexer\TipoToken.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\lexer\Token.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\Accion.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\EscritorParse.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\Gramatica.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\LR1Generator.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\LRTable.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\ParserLR.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\Produccion.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\parser\TipoAccion.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\semantico\AnalizadorSemantico.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\semantico\Atributo.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\semantico\TipoDato.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\ts\EntradaTS.java
+C:\Users\Usuario\Documents\UPM\TERCERO\PDL\EXTRAORDINARIA\ProcesadorLenguajeG63\src\main\java\myjs\ts\TablaSimbolos.java

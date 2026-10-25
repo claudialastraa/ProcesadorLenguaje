@@ -1,0 +1,16 @@
+// prueba completa grupo 63
+function void main(void) {
+    let boolean b;
+    let string s;
+
+    b = !b;
+    b |= b;
+
+    s = 'hola';
+
+    do {
+        write(s);
+    } while (b);
+
+    return;
+}

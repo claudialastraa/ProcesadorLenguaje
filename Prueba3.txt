@@ -1,0 +1,6 @@
+function void main(void) {
+  let boolean b;
+  b = !b;
+  do { write(b); } while (b);
+  return;
+}

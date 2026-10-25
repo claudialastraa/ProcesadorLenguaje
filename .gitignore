@@ -1,0 +1,22 @@
+
+# Java compilado
+*.class
+classes/
+
+# Archivos de salida generados
+output/
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

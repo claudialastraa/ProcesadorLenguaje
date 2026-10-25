@@ -1,0 +1,1 @@
+linea: 19 | SEMANTICO | Identificador 'num_real' no declarado.

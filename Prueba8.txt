@@ -1,0 +1,4 @@
+// Esto es un comentario de linea
+let int a; // declaracion de a
+a = 5; // asignacion
+write(a); // escritura

@@ -1,0 +1,24 @@
+let    int a   ;
+let    int b       ;
+let    float cc ;
+let    int number  ;
+write  'Introduce el primer operando' ;read 
+	a;
+write  'Introduce el segundo operando';read  
+	b;
+
+function float real (float num1)
+{
+	return num1+9.0;
+}
+
+function int
+operacion
+(int num1_, int num2_)
+{
+	let int number_ ;
+	number_ = 88  +  num1_+num2_;
+	return number_;
+}
+number = 0;
+write operacion(b,a);

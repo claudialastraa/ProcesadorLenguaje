@@ -1,0 +1,91 @@
+Axioma = P
+
+Terminales = { let int float boolean string void function if do while read write return id numero real cadena = |=  + == != ! (  )  {  } ,  ; eof }
+
+NoTerminales = { P A B E F G I K L Q R T U V W X Y Z M N }
+
+Producciones = {
+
+P -> A eof
+
+A -> B A
+A -> lambda
+
+B -> let F id ; 
+B -> function E id ( G ) { K } 
+B -> R
+
+E -> F
+E -> void
+
+F -> int
+F -> float
+F -> boolean
+F -> string
+
+G -> void
+G -> F id I
+G -> lambda
+
+I -> , F id I
+I -> lambda
+
+K -> L K
+K -> lambda
+
+L -> let F id ;
+L -> { K } 
+L -> if ( U ) L
+L -> do L while ( U ) ;
+L -> return Q ;
+L -> R
+
+Q -> U
+Q -> lambda
+
+R -> read ( id ) ;
+R -> write ( U ) ;
+R -> id T ;
+
+T -> = U
+T -> |= U
+T -> ( X )
+
+U -> Z W
+
+W -> + Z W
+W -> == Z W
+W -> != Z W
+W -> lambda
+
+Z -> ! Z
+Z -> ( U )
+Z -> id V
+Z -> numero
+Z -> real
+Z -> cadena
+
+V -> ( X )
+V -> lambda
+
+X -> U Y
+X -> lambda
+
+Y -> , U Y
+Y -> lambda
+
+R -> read id ;
+R -> write M ;
+
+M -> N W
+
+N -> ! Z
+N -> id V
+N -> numero
+N -> real
+N -> cadena
+
+B -> do L while ( U ) ;
+B -> if ( U ) L
+
+}

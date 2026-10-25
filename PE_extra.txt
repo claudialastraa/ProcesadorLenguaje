@@ -1,0 +1,7 @@
+function int doble(int x) {
+    return x;
+}
+
+let boolean b;
+
+write doble(b);

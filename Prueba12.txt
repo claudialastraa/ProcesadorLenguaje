@@ -1,0 +1,4 @@
+// Prueba12: tipo incompatible
+let int a;
+let string s;
+a = s;

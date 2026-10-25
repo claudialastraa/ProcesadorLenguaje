@@ -1,0 +1,3 @@
+// Prueba11: variable no declarada
+let int a;
+a = x;

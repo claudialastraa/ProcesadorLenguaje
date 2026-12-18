@@ -52,7 +52,7 @@ src/
 
 ## Pruebas
 
-El repositorio contiene archivos de entrada para probar el procesador, entre ellos `PE1.txt`, `PE1_OK.txt` y varios archivos `Prueba*.txt`.
+La carpeta [`pruebas/`](pruebas/) contiene los archivos de entrada para probar el procesador (`PE*.txt` y `Prueba*.txt`).
 
 Los resultados generados durante la ejecución no se incluyen en el control de versiones cuando están dentro de las carpetas excluidas por `.gitignore`.
 

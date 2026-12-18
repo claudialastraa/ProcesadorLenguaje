@@ -58,7 +58,7 @@ Los resultados generados durante la ejecución no se incluyen en el control de v
 
 ## Memoria del proyecto
 
-La memoria final del Grupo 63 está disponible en el archivo [`MEMORIAFINALGrupo63.pdf`](MEMORIAFINALGrupo63.pdf).
+La memoria final del Grupo 63 está disponible en [`docs/MEMORIAFINALGrupo63.pdf`](docs/MEMORIAFINALGrupo63.pdf).
 
 ## Tecnologías
 
